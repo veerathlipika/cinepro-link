@@ -14,7 +14,57 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      cast_members: {
+        Row: {
+          bio: string
+          category: Database["public"]["Enums"]["cast_category"]
+          city: string
+          company: string
+          contact_email: string
+          created_at: string
+          full_name: string
+          id: string
+          phone: string
+          photo_url: string | null
+          profession: string
+          showreel_url: string | null
+          updated_at: string
+          user_id: string | null
+        }
+        Insert: {
+          bio?: string
+          category?: Database["public"]["Enums"]["cast_category"]
+          city?: string
+          company?: string
+          contact_email?: string
+          created_at?: string
+          full_name: string
+          id?: string
+          phone?: string
+          photo_url?: string | null
+          profession?: string
+          showreel_url?: string | null
+          updated_at?: string
+          user_id?: string | null
+        }
+        Update: {
+          bio?: string
+          category?: Database["public"]["Enums"]["cast_category"]
+          city?: string
+          company?: string
+          contact_email?: string
+          created_at?: string
+          full_name?: string
+          id?: string
+          phone?: string
+          photo_url?: string | null
+          profession?: string
+          showreel_url?: string | null
+          updated_at?: string
+          user_id?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
@@ -23,7 +73,15 @@ export type Database = {
       [_ in never]: never
     }
     Enums: {
-      [_ in never]: never
+      cast_category:
+        | "actor"
+        | "actress"
+        | "videographer"
+        | "photographer"
+        | "cinematographer"
+        | "director"
+        | "producer"
+        | "customer"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -150,6 +208,17 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      cast_category: [
+        "actor",
+        "actress",
+        "videographer",
+        "photographer",
+        "cinematographer",
+        "director",
+        "producer",
+        "customer",
+      ],
+    },
   },
 } as const
