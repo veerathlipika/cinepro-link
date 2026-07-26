@@ -77,12 +77,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "CineCast Hub" },
-      { name: "description", content: "Casting hub for cast, crew and clients." },
-      { property: "og:title", content: "CineCast Hub" },
-      { property: "og:description", content: "Casting hub for cast, crew and clients." },
+      { title: "CineCast Hub — Casting & Film Crew Directory" },
+      { name: "description", content: "Find actors, actresses, directors, cinematographers, photographers, videographers and producers. Browse the cast directory and contact talent directly." },
+      { property: "og:title", content: "CineCast Hub — Casting & Film Crew Directory" },
+      { property: "og:description", content: "Find actors, actresses, directors, cinematographers, photographers, videographers and producers. Browse the cast directory and contact talent directly." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "CineCast Hub — Casting & Film Crew Directory" },
+      { name: "twitter:description", content: "Find actors, actresses, directors, cinematographers, photographers, videographers and producers. Browse the cast directory and contact talent directly." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/2dc64e30-7935-49c6-9052-7a4c050ce1a0/id-preview-ecda1892--91777e8e-e7aa-403f-82d2-f63ae12d5de7.lovable.app-1785076421256.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/2dc64e30-7935-49c6-9052-7a4c050ce1a0/id-preview-ecda1892--91777e8e-e7aa-403f-82d2-f63ae12d5de7.lovable.app-1785076421256.png" },
     ],
     links: [
       {

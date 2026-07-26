@@ -22,7 +22,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "CineCast Hub — Casting & Film Crew Directory" },
       {
         property: "og:description",
-        content: "Advertise your film work and hire verified cast and crew in one place.",
+        content: "Find actors, actresses, directors, cinematographers, photographers, videographers and producers. Browse the cast directory and contact talent directly.",
       },
     ],
   }),
