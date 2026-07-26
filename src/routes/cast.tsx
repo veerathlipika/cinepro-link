@@ -36,7 +36,7 @@ export const Route = createFileRoute("/cast")({
 });
 
 function CastPage() {
-  const { q, category } = Route.useSearch();
+  const { q, category } = Route.useSearch() as CastSearch;
 
   const { data, isLoading } = useQuery({
     queryKey: ["cast", q ?? "", category ?? ""],
