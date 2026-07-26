@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.handle_new_cast_user() FROM anon, authenticated, public;
