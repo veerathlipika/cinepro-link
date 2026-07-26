@@ -6,8 +6,9 @@ import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { CATEGORIES, CATEGORY_LABELS, initials, type CastMember } from "@/lib/casting";
 import heroPoster from "@/assets/hero-set.jpg";
+import cinemaHero from "@/assets/cinema-hero.mp4.asset.json";
 
-const HERO_VIDEO = "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4";
+const HERO_VIDEO = cinemaHero.url;
 
 export const Route = createFileRoute("/")({
   head: () => ({
